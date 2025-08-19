@@ -15,6 +15,7 @@
  */
 package ru.aleshin.timeplanner.domain
 
+import android.content.Context
 import ru.aleshin.core.utils.platform.services.CrashlyticsService
 
 /**
@@ -23,5 +24,9 @@ import ru.aleshin.core.utils.platform.services.CrashlyticsService
 class CrashlyticsServiceImpl : CrashlyticsService {
     override fun sendLog(message: String) = Unit
     override fun recordException(exception: Throwable, issueKey: String) = Unit
-    override fun initializeService(context: Context) = Unit
+    override fun initializeService() {
+        //TODO("Not yet implemented")
+    }
+
+    //override fun initializeService(context: Context) = Unit
 }

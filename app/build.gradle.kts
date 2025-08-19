@@ -65,20 +65,20 @@ android {
 
     signingConfigs {
         create("release") {
-            storeFile = file(localProperties.getProperty("storeFile"))
-            storePassword = localProperties.getProperty("storePassword")
-            keyAlias = localProperties.getProperty("keyAlias")
-            keyPassword = localProperties.getProperty("keyPassword")
+            keyAlias = "demo"
+            keyPassword = "demokeystore"
+            storeFile = file("/Users/ayushshakya/development/demo_keystore")
+            storePassword = "demokeystore"
             enableV1Signing = true
             enableV2Signing = true
             enableV3Signing = true
             enableV4Signing = true
         }
         getByName("debug") {
-            storeFile = file(localProperties.getProperty("storeFile"))
-            storePassword = localProperties.getProperty("storePassword")
-            keyAlias = localProperties.getProperty("keyAlias")
-            keyPassword = localProperties.getProperty("keyPassword")
+            keyAlias = "demo"
+            keyPassword = "demokeystore"
+            storeFile = file("/Users/ayushshakya/development/demo_keystore")
+            storePassword = "demokeystore"
         }
     }
 

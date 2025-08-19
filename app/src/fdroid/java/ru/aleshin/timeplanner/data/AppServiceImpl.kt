@@ -15,6 +15,7 @@
  */
 package ru.aleshin.timeplanner.domain
 
+import android.content.Context
 import ru.aleshin.core.utils.platform.services.AppService
 import ru.aleshin.core.utils.platform.services.Flavor
 
@@ -29,5 +30,7 @@ class AppServiceImpl : AppService {
     override val isAvailableServices: Boolean
         get() = false
 
-    override fun initializeApp(context: Context) = Unit
+    override fun initializeApp() {
+        //TODO("Not yet implemented")
+    }
 }
